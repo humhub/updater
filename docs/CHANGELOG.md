@@ -5,6 +5,7 @@ Changelog
 ------------------
 - Enh: Cards instead of Bootstrap 3 panels of the core 1.20 (humhub/humhub#8777)
 - Enh: Update for HumHub 1.20 (core `MenuLink` and `Icon`, Tabler icons for the update steps)
+- Chg: Removed animate.css class names, which had no effect; the core 1.20 no longer loads animate.css (humhub/humhub#8899)
 
 2.5.0 (November 9, 2026)
 ------------------------
